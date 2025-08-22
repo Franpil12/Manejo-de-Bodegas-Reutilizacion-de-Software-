@@ -1,0 +1,343 @@
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+C:\Users\franp\source\repos\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEliminar.resources
+E:\Visual\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEliminar.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+C:\Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEliminar.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol3\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.EditarProducto.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.EditarProducto.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+C:\Bodegas\Vol5Bodegas\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.EditarProducto.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexManejo.EditarKardex.resources
+E:\Visual\Vol6\ManejoBaseDeDatos_Bodegas (1)\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Reportes.ReportesForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.exe
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll.config
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.deps.json
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.runtimeconfig.json
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.AssemblyReference.cache
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Bodegas.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasCrear.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.BodegasManejo.BodegasEditar.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexManejo.EditarKardex.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.KardexForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Login.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.MainForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.CrearProducto.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductoManejo.EditarProducto.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.ProductosForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.Reportes.ReportesForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.TraspasosForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.CrearUsuario.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.EditarUsuario.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosManejo.Password.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.Vista.UsuariosForm.resources
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.GenerateResource.cache
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfoInputs.cache
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.AssemblyInfo.cs
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.csproj.CoreCompileInputs.cache
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBa.AECCCC52.Up2Date
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\refint\ManejoBaseDeDatos_Bodegas.dll
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.pdb
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ManejoBaseDeDatos_Bodegas.genruntimeconfig.cache
+C:\Bodegas\Vol6Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\ManejoBaseDeDatos_Bodegas\obj\Debug\net8.0-windows\ref\ManejoBaseDeDatos_Bodegas.dll

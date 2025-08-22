@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Vista\BodegasManejo\Bodegas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\BodegasManejo\BodegasCrear.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\BodegasManejo\BodegasEditar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\KardexManejo\EditarKardex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\KardexManejo\KardexForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\ProductoManejo\CrearProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\ProductoManejo\EditarProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\ProductoManejo\ProductosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\Reportes\ReportesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\TraspasosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\UsuariosManejo\CrearUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\UsuariosManejo\EditarUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\UsuariosManejo\Password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vista\UsuariosManejo\UsuariosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
