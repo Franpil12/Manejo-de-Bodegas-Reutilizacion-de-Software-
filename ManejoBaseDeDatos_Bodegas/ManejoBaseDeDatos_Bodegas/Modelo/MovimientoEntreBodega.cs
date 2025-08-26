@@ -16,6 +16,8 @@ namespace ManejoBaseDeDatos_Bodegas.Modelo
         public DateTime FechaSolicitud { get; set; }
         public DateTime? FechaAprobacion { get; set; } // Puede ser NULL
         public int IdEstadoTraspaso { get; set; } // FK a Estados_Traspaso
+        public int? IdBodegaOrigen { get; set; } // Nueva propiedad para la bodega de origen
+        public int? IdBodegaDestino { get; set; } // Nueva propiedad para la bodega de destino
 
         // Propiedades de navegación para mostrar información relacionada
         public Kardex KardexSalida { get; set; }
@@ -23,5 +25,7 @@ namespace ManejoBaseDeDatos_Bodegas.Modelo
         public Usuario UsuarioSolicita { get; set; }
         public Usuario UsuarioAprueba { get; set; }
         public EstadoTraspaso EstadoTraspaso { get; set; }
+        public Bodega BodegaOrigen { get; set; } // Nueva propiedad de navegación
+        public Bodega BodegaDestino { get; set; } // Nueva propiedad de navegación
     }
 }

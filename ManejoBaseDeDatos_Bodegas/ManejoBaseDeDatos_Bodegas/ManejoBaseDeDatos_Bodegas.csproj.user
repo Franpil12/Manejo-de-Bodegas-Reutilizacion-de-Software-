@@ -22,6 +22,9 @@
     <Compile Update="Vista\MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Vista\MovimientoEntreBodegasInsertar\AceptarRechazar.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Vista\ProductoManejo\CrearProducto.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -34,7 +37,7 @@
     <Compile Update="Vista\Reportes\ReportesForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Vista\TraspasosForm.cs">
+    <Compile Update="Vista\MovimientoEntreBodegasInsertar\TraspasosForm.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Vista\UsuariosManejo\CrearUsuario.cs">

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManejoBaseDeDatos_Bodegas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e8c085fb4db4f8ef18add4828993ff4c202770d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManejoBaseDeDatos_Bodegas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManejoBaseDeDatos_Bodegas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

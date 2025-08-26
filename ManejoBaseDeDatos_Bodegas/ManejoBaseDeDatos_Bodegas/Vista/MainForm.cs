@@ -11,6 +11,7 @@ using ManejoBaseDeDatos_Bodegas.Modelo;
 using ManejoBaseDeDatos_Bodegas.Vista;
 using ManejoBaseDeDatos_Bodegas.Controlador;
 using ManejoBaseDeDatos_Bodegas.Vista.Reportes;
+using ManejoBaseDeDatos_Bodegas.Vista.MovimientoEntreBodegasInsertar;
 
 namespace ManejoBaseDeDatos_Bodegas.Vista
 {
@@ -55,7 +56,8 @@ namespace ManejoBaseDeDatos_Bodegas.Vista
                     menuOptions.Add("Gestionar Usuarios", OpenUsersForm); // Nueva opción para el admin
                     menuOptions.Add("Ver Kardex", OpenKardexForm);
                     menuOptions.Add("Registros", OpenReportsForm);
-                    //menuOptions.Add("Traspasos entre Bodegas", OpenTransfersForm);
+                    menuOptions.Add("Traspasos entre Bodegas", OpenTransfersForm);
+                    menuOptions.Add("Aceptar/Rechazar Traspasos", TranseferAcept);
                     break;
                 case "Almacenero":
                     menuOptions.Add("Gestión de Inventario", OpenInventoryManagementForm);
@@ -174,9 +176,17 @@ namespace ManejoBaseDeDatos_Bodegas.Vista
                 return;
             }
 
-            MessageBox.Show("Abriendo formulario de Traspasos entre Bodegas...", "Módulo: Traspasos", MessageBoxButtons.OK, MessageBoxIcon.Information);
             TraspasosForm traspasosForm = new TraspasosForm(_loggedInUser.IdUsuario);
+            traspasosForm.FormClosed += (s, args) => this.Show(); // Mostrar MainForm al cerrar Traspasos
             traspasosForm.Show(); // O ShowDialog()
+            this.Hide(); // Opcional
+        }
+
+        private void TranseferAcept()
+        {
+            AceptarRechazar aceptarRechazarForm = new AceptarRechazar(_loggedInUser.IdUsuario);
+            aceptarRechazarForm.FormClosed += (s, args) => this.Show(); // Mostrar MainForm al cerrar AceptarRechazar
+            aceptarRechazarForm.Show(); // O ShowDialog()
             this.Hide(); // Opcional
         }
 

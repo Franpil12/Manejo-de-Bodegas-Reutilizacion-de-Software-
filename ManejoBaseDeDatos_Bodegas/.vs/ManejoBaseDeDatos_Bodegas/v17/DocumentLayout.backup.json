@@ -1,46 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\",
+  "WorkspaceRootPath": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\usuariosmanejo\\crearusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\usuariosmanejo\\crearusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\aceptarrechazar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\aceptarrechazar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\usuariosmanejo\\crearusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\usuariosmanejo\\crearusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\aceptarrechazar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\aceptarrechazar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\productomanejo\\editarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\productomanejo\\editarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\traspasosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\movimientoentrebodegasinsertar\\traspasosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\productomanejo\\editarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\productomanejo\\editarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\kardexmanejo\\kardexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\kardexmanejo\\kardexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\productomanejo\\crearproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\productomanejo\\crearproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\kardexmanejo\\kardexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\kardexmanejo\\kardexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\productomanejo\\crearproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\productomanejo\\crearproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\dal\\inventariobodegarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\dal\\inventariobodegarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\controlador\\traspasoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\controlador\\traspasoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\controlador\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\controlador\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\modelo\\movimientoentrebodega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\modelo\\movimientoentrebodega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|c:\\bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\vista\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\modelo\\kardex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\modelo\\kardex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\manejobasededatos_bodegas\\vista\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\vista\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|e:\\visual\\vol7\\vol6bodegas\\vol6bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\manejobasededatos_bodegas\\modelo\\estadotraspaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9223A3-501D-4761-AB9B-E16CF11635B5}|ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas.csproj|solutionrelative:manejobasededatos_bodegas\\modelo\\estadotraspaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -65,129 +65,156 @@
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CrearUsuario.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAAALIAAAANAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "TraspasosForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\TraspasosForm.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\TraspasosForm.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\TraspasosForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\TraspasosForm.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:22:09.634Z",
+              "WhenOpened": "2025-08-26T04:28:40.886Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KardexForm.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAD4vykAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T04:24:40.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TraspasosController.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Controlador\\TraspasosController.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Controlador\\TraspasosController.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Controlador\\TraspasosController.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Controlador\\TraspasosController.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAtwAcBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T01:37:04.298Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CrearUsuario.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs [Dise\u00F1o]",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\UsuariosManejo\\CrearUsuario.cs [Dise\u00F1o]",
+              "Title": "AceptarRechazar.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:21:51.855Z",
+              "WhenOpened": "2025-08-25T23:47:54.068Z",
               "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EditarProducto.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "ViewState": "AgIAAGwAAAAAAAAAAAAQwG8AAAANAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AceptarRechazar.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\MovimientoEntreBodegasInsertar\\AceptarRechazar.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAD4v6EAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:14:36.083Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EditarProducto.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs [Dise\u00F1o]",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\EditarProducto.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:14:16.145Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CrearProducto.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "ViewState": "AgIAAL0AAAAAAAAAAAAIwMEAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:04:52.559Z",
+              "WhenOpened": "2025-08-26T00:00:16.088Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "CrearProducto.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs [Dise\u00F1o]",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\ProductoManejo\\CrearProducto.cs [Dise\u00F1o]",
+              "Title": "InventarioBodegaRepository.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\DAL\\InventarioBodegaRepository.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\DAL\\InventarioBodegaRepository.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\DAL\\InventarioBodegaRepository.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\DAL\\InventarioBodegaRepository.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAADgvxQAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T14:00:48.646Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PasswordHasher.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Utils\\PasswordHasher.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Utils\\PasswordHasher.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Utils\\PasswordHasher.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Utils\\PasswordHasher.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T13:53:07.811Z",
+              "WhenOpened": "2025-08-26T02:00:29.138Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Controlador\\AuthController.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Controlador\\AuthController.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Controlador\\AuthController.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Controlador\\AuthController.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAowDQAAAAtAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "KardexForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\KardexManejo\\KardexForm.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T13:52:46.708Z",
+              "WhenOpened": "2025-08-26T04:24:36.44Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "9d7ba37a-aeba-471f-8ac7-0e0418f6b117",
+        "Display": 1,
+        "X": 60,
+        "Y": 600,
+        "Width": 956,
+        "Height": 806,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MovimientoEntreBodega.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\MovimientoEntreBodega.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Modelo\\MovimientoEntreBodega.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\MovimientoEntreBodega.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Modelo\\MovimientoEntreBodega.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:37:56.93Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAuwGEAAAAjAAAAAAAAAA==",
+              "Title": "Kardex.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\Kardex.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Modelo\\Kardex.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\Kardex.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Modelo\\Kardex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T13:17:13.133Z",
+              "WhenOpened": "2025-08-26T01:24:28.353Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "MainForm.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs",
-              "ToolTip": "C:\\Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs [Dise\u00F1o]",
-              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Vista\\MainForm.cs [Dise\u00F1o]",
+              "Title": "EstadoTraspaso.cs",
+              "DocumentMoniker": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\EstadoTraspaso.cs",
+              "RelativeDocumentMoniker": "ManejoBaseDeDatos_Bodegas\\Modelo\\EstadoTraspaso.cs",
+              "ToolTip": "E:\\Visual\\Vol7\\Vol6Bodegas\\Vol6Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\ManejoBaseDeDatos_Bodegas\\Modelo\\EstadoTraspaso.cs",
+              "RelativeToolTip": "ManejoBaseDeDatos_Bodegas\\Modelo\\EstadoTraspaso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T13:16:48.991Z"
+              "WhenOpened": "2025-08-26T00:34:50.308Z",
+              "EditorCaption": ""
             }
           ]
         }

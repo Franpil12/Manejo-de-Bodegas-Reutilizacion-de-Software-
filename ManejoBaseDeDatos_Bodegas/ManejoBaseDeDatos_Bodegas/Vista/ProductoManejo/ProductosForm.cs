@@ -35,6 +35,7 @@ namespace ManejoBaseDeDatos_Bodegas.Vista
             {
                 List<InventarioBodega> inventario = inventarioBodegaController.ObtenerTodosInventarios();
                 dgvProductos.DataSource = inventario
+                    .OrderByDescending(i => i.IdInventarioBodega)
                     .Select(i => new
                     {
                         i.IdInventarioBodega,

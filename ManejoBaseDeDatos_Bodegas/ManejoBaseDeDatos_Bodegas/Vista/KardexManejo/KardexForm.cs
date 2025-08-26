@@ -35,7 +35,7 @@ namespace ManejoBaseDeDatos_Bodegas.Vista
             {
                 List<Kardex> movimientos = _kardexController.ObtenerTodosLosMovimientos();
                 dgvKardex.DataSource = movimientos
-                .OrderBy(u => u.IdKardex)
+                .OrderByDescending(u => u.IdKardex)
                 .Select(u => new
                 {
                     u.IdKardex,

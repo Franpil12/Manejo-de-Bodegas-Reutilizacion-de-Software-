@@ -106,6 +106,7 @@
             // cmbTipoMovimiento
             // 
             cmbTipoMovimiento.DisplayMember = "NombreTipo";
+            cmbTipoMovimiento.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbTipoMovimiento.FormattingEnabled = true;
             cmbTipoMovimiento.Location = new Point(7, 37);
             cmbTipoMovimiento.Name = "cmbTipoMovimiento";

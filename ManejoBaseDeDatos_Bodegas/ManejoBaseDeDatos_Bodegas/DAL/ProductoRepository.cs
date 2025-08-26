@@ -172,5 +172,54 @@ namespace ManejoBaseDeDatos_Bodegas.DAL
                 }
             }
         }
+
+        public List<Producto> GetProductosByBodegaId(int idBodega)
+        {
+            List<Producto> productos = new List<Producto>();
+            using (MySqlConnection connection = _dbConnection.ObtenerConexion())
+            {
+                connection.Open();
+                string query = @"
+                    SELECT 
+                        P.id_producto, 
+                        P.sku, 
+                        P.nombre, 
+                        P.descripcion, 
+                        P.unidad_medida, 
+                        P.id_estado,
+                        EP.nombre_estado
+                    FROM Inventario_Bodega AS IB
+                    INNER JOIN Productos AS P ON IB.id_producto = P.id_producto
+                    INNER JOIN Estados_Producto AS EP ON P.id_estado = EP.id_estado
+                    WHERE IB.id_bodega = @idBodega AND IB.cantidad > 0;";
+
+                using (MySqlCommand command = new MySqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@idBodega", idBodega);
+
+                    using (MySqlDataReader reader = command.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            productos.Add(new Producto
+                            {
+                                IdProducto = reader.GetInt32("id_producto"),
+                                Sku = reader.GetString("sku"),
+                                Nombre = reader.GetString("nombre"),
+                                Descripcion = reader.IsDBNull(reader.GetOrdinal("descripcion")) ? null : reader.GetString("descripcion"),
+                                UnidadMedida = reader.GetString("unidad_medida"),
+                                IdEstado = reader.GetInt32("id_estado"),
+                                Estado = new EstadoProducto
+                                {
+                                    IdEstado = reader.GetInt32("id_estado"),
+                                    NombreEstado = reader.GetString("nombre_estado")
+                                }
+                            });
+                        }
+                    }
+                }
+            }
+            return productos;
+        }
     }
 }

@@ -52,6 +52,19 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
             }
         }
 
+        public List<EstadoTraspaso> estadoTraspasos()
+        {
+            try
+            {
+                return _estadoTraspasoRepository.GetAll();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error al obtener estados de traspaso: {ex.Message}");
+                throw new ApplicationException("No se pudieron cargar los estados de traspaso.", ex);
+            }
+        }
+
         public List<Bodega> ObtenerTodasLasBodegas()
         {
             try
@@ -136,7 +149,7 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
                     {
                         IdBodega = idBodegaOrigen,
                         IdProducto = idProducto,
-                        IdTipoMovimiento = TIPO_MOV_SALIDA_TRASPASO_ID, // Usar ID predefinido para Salida por Traspaso
+                        IdTipoMovimiento = 4, // Usar ID predefinido para Salida por Traspaso
                         IdUsuario = idUsuarioSolicita,
                         Cantidad = cantidad,
                         Descripcion = $"Traspaso solicitado a bodega {_bodegaRepository.GetById(idBodegaDestino)?.Nombre}. {descripcion}",
@@ -154,7 +167,9 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
                         IdKardexSalida = idKardexSalida,
                         IdUsuarioSolicita = idUsuarioSolicita,
                         FechaSolicitud = DateTime.Now,
-                        IdEstadoTraspaso = ESTADO_PENDIENTE_ID // Establecer estado como PENDIENTE
+                        IdEstadoTraspaso = 1,
+                        IdBodegaOrigen = idBodegaOrigen,
+                        IdBodegaDestino = idBodegaDestino
                     };
                     _traspasoRepository.Add(nuevoTraspaso, connection, transaction);
 
@@ -173,7 +188,8 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
         }
 
         // Método para APROBAR un traspaso
-        public void AprobarTraspaso(int idTraspaso, int idUsuarioAprueba)
+        public void 
+            AprobarTraspaso(int idTraspaso, int idUsuarioAprueba, int idBodegaDestino, int idproducto, decimal Cantidad)
         {
             using (MySqlConnection connection = _dbConnection.ObtenerConexion())
             {
@@ -195,22 +211,16 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
                         throw new InvalidOperationException("Solo se pueden aprobar traspasos con estado PENDIENTE.");
                     }
 
-                    // Obtener detalles del movimiento de salida del Kardex para el producto y cantidad
-                    Kardex kardexSalida = _kardexRepository.GetAll().Find(k => k.IdKardex == traspaso.IdKardexSalida); // Puedes crear un GetById específico
-                    if (kardexSalida == null)
-                    {
-                        throw new InvalidOperationException("No se encontró el registro de salida en el Kardex para este traspaso.");
-                    }
 
                     // 2. Registrar entrada en Kardex de la bodega de destino
                     Kardex entradaKardex = new Kardex
                     {
-                        IdBodega = kardexSalida.Bodega.IdBodega, // La bodega de destino es la bodega que recibió el traspaso
-                        IdProducto = kardexSalida.Producto.IdProducto,
-                        IdTipoMovimiento = TIPO_MOV_ENTRADA_TRASPASO_ID, // Usar ID predefinido para Entrada por Traspaso
+                        IdBodega = idBodegaDestino, // La bodega de destino es la bodega que recibió el traspaso
+                        IdProducto = idproducto,
+                        IdTipoMovimiento = 3, // Usar ID predefinido para Entrada por Traspaso
                         IdUsuario = idUsuarioAprueba,
-                        Cantidad = kardexSalida.Cantidad, // Misma cantidad que salió
-                        Descripcion = $"Traspaso recibido de bodega {_bodegaRepository.GetById(kardexSalida.Bodega.IdBodega)?.Nombre}. (Aprobado por: {_traspasoRepository.GetAll().Find(u => u.IdUsuarioSolicita == idUsuarioAprueba)?.UsuarioSolicita.NombreCompleto})",
+                        Cantidad = Cantidad, // Misma cantidad que salió
+                        Descripcion = $"Traspaso recibido de otra bodega",
                         FechaMovimiento = DateTime.Now
                     };
                     int idKardexEntrada = _kardexRepository.Add(entradaKardex, connection, transaction);
@@ -233,7 +243,7 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
                     traspaso.IdKardexEntrada = idKardexEntrada; // Asignar el ID del registro de entrada
                     traspaso.IdUsuarioAprueba = idUsuarioAprueba;
                     traspaso.FechaAprobacion = DateTime.Now;
-                    traspaso.IdEstadoTraspaso = ESTADO_APROBADO_ID;
+                    traspaso.IdEstadoTraspaso = 2;
                     _traspasoRepository.Update(traspaso, connection, transaction);
 
                     transaction.Commit();
@@ -324,6 +334,20 @@ namespace ManejoBaseDeDatos_Bodegas.Controlador
                     Console.WriteLine($"Error al rechazar traspaso: {ex.Message}");
                     throw new ApplicationException("Ocurrió un error al rechazar el traspaso. Detalles: " + ex.Message, ex);
                 }
+            }
+        }
+
+        public List<Producto> ObtenerProductosPorBodega(int idBodega)
+        {
+            try
+            {
+                // Llamar al método del repositorio para filtrar los productos por bodega
+                return _productoRepository.GetProductosByBodegaId(idBodega);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error al obtener productos por bodega: {ex.Message}");
+                throw new ApplicationException("No se pudieron cargar los productos de la bodega seleccionada.", ex);
             }
         }
     }
